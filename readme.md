@@ -1,3 +1,4 @@
+https://youtu.be/Gc6v7BmF8G0
 A simple text editor that allows text insertion, deletion, and undo via a stack data structure.
 
 The class "TextOperation" represents an operation performed on the text and includes information about the type of operation.
